@@ -27,6 +27,45 @@
 
 ---
 
+## ⭐ Flagship Skills / Skill chủ lực
+
+> *The three engines that power everything else.*
+> *Ba cỗ máy làm nền cho tất cả.*
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### 🔥 [omni-forge](https://github.com/NachaFromMars/omni-forge)
+**The forge.**
+Sequential Competition + Mix Edition — multiple AIs write the same passage, the best wins, strengths get merged. The strongest creative engine in the arsenal.
+
+*Lò rèn. Nhiều AI viết cùng một đoạn, bản tốt nhất thắng, gộp điểm mạnh.*
+
+</td>
+<td width="33%" valign="top">
+
+### 🧠 [infinity-neural](https://github.com/NachaFromMars/infinity-neural)
+**The memory.**
+Zero-decay neural memory with instinct-level recall. 46 MCP tools, 3-layer lazy recall, fact supersession. Neurons never die.
+
+*Bộ nhớ. Zero-decay, recall bản năng, 46 MCP tools. Neuron không bao giờ chết.*
+
+</td>
+<td width="33%" valign="top">
+
+### ⚗️ [theosis](https://github.com/NachaFromMars/theosis)
+**The council.**
+Multi-model orchestration: fan-out → cross-audit → patch → merge. Stop trusting one model — let a council refine the answer.
+
+*Hội đồng. Fan-out → cross-audit → patch → merge. Đừng tin một model.*
+
+</td>
+</tr>
+</table>
+
+---
+
 ## ✍️ Creative Writing & Novel Forging
 ### Viết sáng tạo & Rèn tiểu thuyết
 
