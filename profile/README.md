@@ -8,7 +8,7 @@
 *Built for [OpenClaw](https://github.com/openclaw/openclaw) — the agent runtime that turns an LLM into a tireless operator.*
 *Xây cho [OpenClaw](https://github.com/openclaw/openclaw) — runtime biến một LLM thành trợ lý không bao giờ mệt.*
 
-![Skills](https://img.shields.io/badge/Skills-108-blueviolet?style=for-the-badge)
+![Skills](https://img.shields.io/badge/Skills-109-blueviolet?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/Platform-OpenClaw-C9A96E?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/Languages-EN%20%7C%20VI%20%7C%20ZH-success?style=for-the-badge)
 
@@ -45,11 +45,11 @@ Sequential Competition + Mix Edition — multiple AIs write the same passage, th
 </td>
 <td width="33%" valign="top">
 
-### 🧠 [infinity-neural](https://github.com/NachaFromMars/infinity-neural)
-**The memory.**
-Zero-decay neural memory with instinct-level recall. 46 MCP tools, 3-layer lazy recall, fact supersession. Neurons never die.
+### 🧠 [infinity-neural-memory](https://github.com/NachaFromMars/infinity-neural-memory)
+**The memory — V1 Final (1.0.1).**
+Append-only timeline, hybrid BM25+vector recall, two governance gates, PII+secret redaction, Vietnamese NLP. 73 tests. Zero dependencies. The honest brain for long-running agents.
 
-*Bộ nhớ. Zero-decay, recall bản năng, 46 MCP tools. Neuron không bao giờ chết.*
+*Bộ nhớ — V1 Final. Timeline append-only, recall hybrid BM25+vector, 2 cổng kiểm soát, redact PII+secret, NLP tiếng Việt. 73 tests. Không dependency.*
 
 </td>
 <td width="33%" valign="top">
@@ -147,7 +147,8 @@ Multi-model orchestration: fan-out → cross-audit → patch → merge. Stop tru
 
 | Skill | What it does / Làm gì |
 |---|---|
-| [**infinity-neural**](https://github.com/NachaFromMars/infinity-neural) | Zero-decay neural memory, 46 MCP tools, instinct recall |
+| [**infinity-neural-memory**](https://github.com/NachaFromMars/infinity-neural-memory) | **V1 Final (1.0.1)** — append-only timeline, hybrid recall, governance gates, 73 tests, zero deps |
+| [**infinity-neural**](https://github.com/NachaFromMars/infinity-neural) | V3.1 Instinct Edition — 46 MCP tools, 3-layer lazy recall, auto-remember, fact supersession |
 | [**core-brain-mula**](https://github.com/NachaFromMars/core-brain-mula) | Zero-decay memory setup + conflict resolution |
 | [**memory-tiering**](https://github.com/NachaFromMars/memory-tiering) | HOT/WARM/COLD 3-tier memory management |
 | [**context-budgeting**](https://github.com/NachaFromMars/context-budgeting) | Context window optimization + pre-compaction checkpoints |
